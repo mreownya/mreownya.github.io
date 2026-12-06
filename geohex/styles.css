@@ -355,8 +355,16 @@ h3 {
 	color: var(--muted);
 }
 
-.download .button {
+.download-actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 10px;
 	margin-bottom: 14px;
+}
+
+.download .button {
+	margin-bottom: 0;
 }
 
 .about {
