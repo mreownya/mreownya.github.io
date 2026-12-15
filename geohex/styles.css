@@ -53,7 +53,6 @@ img {
 	height: auto;
 }
 
-.site-header,
 main,
 footer {
 	width: min(1180px, calc(100% - 40px));
@@ -68,7 +67,8 @@ footer {
 	align-items: center;
 	justify-content: space-between;
 	gap: 18px;
-	padding: 14px 0;
+	width: 100%;
+	padding: 14px max(20px, calc((100% - 1180px) / 2));
 	background: rgba(14, 23, 18, 0.84);
 	border-bottom: 1px solid var(--line);
 	backdrop-filter: blur(14px);
@@ -439,10 +439,13 @@ footer .small {
 }
 
 @media (max-width: 640px) {
-	.site-header,
 	main,
 	footer {
 		width: min(1180px, calc(100% - 28px));
+	}
+
+	.site-header {
+		padding-inline: 14px;
 	}
 
 	.site-nav a:not(.nav-download) {
