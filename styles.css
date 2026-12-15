@@ -1,10 +1,10 @@
 :root {
-	--bg: #22131d;
-	--ink: #fff4fa;
-	--muted: #e4bfd4;
-	--green: #ffa6d2;
-	--green-2: #e2a9ff;
-	--line: rgba(255, 232, 244, 0.18);
+	--bg: #240b20;
+	--ink: #fff6fb;
+	--muted: #e4b5d8;
+	--green: #ff78c6;
+	--green-2: #d983ff;
+	--line: rgba(255, 207, 239, 0.2);
 }
 
 * {
@@ -19,9 +19,10 @@ body {
 	padding: 28px;
 	background-color: var(--bg);
 	background-image:
-		radial-gradient(circle at 50% 0%, rgba(255, 166, 210, 0.22), transparent 42%),
-		radial-gradient(circle at 50% 100%, rgba(226, 169, 255, 0.16), transparent 46%),
-		radial-gradient(rgba(255, 232, 244, 0.05) 1px, transparent 1px);
+		radial-gradient(circle at 18% -8%, rgba(255, 120, 198, 0.42), transparent 45%),
+		radial-gradient(circle at 82% 8%, rgba(217, 131, 255, 0.32), transparent 42%),
+		radial-gradient(circle at 50% 108%, rgba(255, 183, 221, 0.24), transparent 48%),
+		radial-gradient(rgba(255, 207, 239, 0.06) 1px, transparent 1px);
 	background-size: auto, auto, 22px 22px;
 	color: var(--ink);
 	font-family: 'Nunito', ui-rounded, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -67,9 +68,9 @@ h1 {
 	display: inline-flex;
 	align-items: center;
 	padding: 9px 16px;
-	border: 1px solid rgba(255, 166, 210, 0.62);
+	border: 1px solid rgba(255, 120, 198, 0.7);
 	border-radius: 999px;
-	background: rgba(53, 33, 47, 0.86);
+	background: rgba(58, 21, 51, 0.86);
 	color: var(--ink);
 	font-family: 'Fredoka', 'Nunito', sans-serif;
 	font-size: 0.95rem;
@@ -80,7 +81,7 @@ h1 {
 
 .account-cta a:hover {
 	border-color: var(--green);
-	background: rgba(72, 45, 65, 0.95);
+	background: rgba(82, 34, 74, 0.95);
 }
 
 .apps {
@@ -113,7 +114,7 @@ h1 {
 	padding: 12px 16px;
 	border: 1px solid var(--line);
 	border-radius: 14px;
-	background: rgba(53, 33, 47, 0.86);
+	background: rgba(58, 21, 51, 0.86);
 	text-align: left;
 	text-decoration: none;
 	color: var(--ink);
@@ -121,8 +122,8 @@ h1 {
 }
 
 .app-card:hover {
-	border-color: rgba(255, 166, 210, 0.62);
-	background: rgba(72, 45, 65, 0.95);
+	border-color: rgba(255, 120, 198, 0.7);
+	background: rgba(82, 34, 74, 0.95);
 }
 
 .app-icon {

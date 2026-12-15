@@ -10,18 +10,19 @@ html,
 body {
 	margin: 0;
 	min-height: 100%;
-	background: #22131d;
+	background: #240b20;
 }
 
 body {
 	min-height: 100vh;
-	background-color: #22131d;
+	background-color: #240b20;
 	background-image:
-		radial-gradient(circle at 50% 0%, rgba(255, 166, 210, 0.2), transparent 42%),
-		radial-gradient(circle at 50% 100%, rgba(226, 169, 255, 0.14), transparent 46%),
-		radial-gradient(rgba(255, 232, 244, 0.05) 1px, transparent 1px);
+		radial-gradient(circle at 18% -8%, rgba(255, 120, 198, 0.42), transparent 45%),
+		radial-gradient(circle at 82% 8%, rgba(217, 131, 255, 0.32), transparent 42%),
+		radial-gradient(circle at 50% 108%, rgba(255, 183, 221, 0.24), transparent 48%),
+		radial-gradient(rgba(255, 207, 239, 0.06) 1px, transparent 1px);
 	background-size: auto, auto, 22px 22px;
-	color: #fff4fa;
+	color: #fff6fb;
 }
 
 .everbloom-account-page {
@@ -45,7 +46,7 @@ body {
 	display: flex;
 	align-items: center;
 	gap: 9px;
-	color: #fff4fa;
+	color: #fff6fb;
 	text-decoration: none;
 }
 
@@ -55,7 +56,7 @@ body {
 	font-weight: 600;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
-	color: #ffa6d2;
+	color: #ff78c6;
 }
 
 .brand-name {
@@ -73,12 +74,12 @@ body {
 }
 
 .site-header nav a {
-	color: #e4bfd4;
+	color: #e4b5d8;
 	text-decoration: none;
 }
 
 .site-header nav a:hover {
-	color: #fff4fa;
+	color: #fff6fb;
 }
 
 main {
@@ -95,7 +96,7 @@ main {
 	font-weight: 600;
 	letter-spacing: 0.18em;
 	text-transform: uppercase;
-	color: #ffa6d2;
+	color: #ff78c6;
 }
 
 h1 {
@@ -108,39 +109,39 @@ h1 {
 
 .lede {
 	margin: 0 0 22px;
-	color: #e4bfd4;
+	color: #e4b5d8;
 	font-size: 1.02rem;
 	line-height: 1.55;
 }
 
 .account-card {
 	padding: 16px;
-	border: 1px solid rgba(255, 232, 244, 0.18);
+	border: 1px solid rgba(255, 207, 239, 0.2);
 	border-radius: 20px;
-	background: rgba(53, 33, 47, 0.86);
+	background: rgba(58, 21, 51, 0.86);
 	box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
 }
 
 .small {
 	margin: 16px 0 0;
 	text-align: center;
-	color: #e4bfd4;
+	color: #e4b5d8;
 	font-size: 0.86rem;
 }
 
 .small strong {
-	color: #fff4fa;
+	color: #fff6fb;
 }
 
 footer {
 	padding: 18px;
 	text-align: center;
-	color: #e4bfd4;
+	color: #e4b5d8;
 	font-size: 0.8rem;
 }
 
 footer a {
-	color: #ffa6d2;
+	color: #ff78c6;
 	font-weight: 700;
 	text-decoration: none;
 }
