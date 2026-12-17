@@ -2,8 +2,8 @@
   "version": "0.2.5",
   "size": 52906539,
   "sha256": "8f45fb33515e9aeb1d4ff2a0c0224886bf5477f33f95b54d33e60cf83cd71efe",
-  "notes": "",
-  "publishedAt": "2026-12-17T09:13:45Z",
+  "notes": "Adds project export formats, vertical dropdown options, fixed new tab text selection, Android Google sign-in through the browser, and a public update manifest fallback.",
+  "publishedAt": "2026-12-17T09:16:04Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
