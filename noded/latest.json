@@ -2,8 +2,8 @@
   "version": "0.2.6",
   "size": 52907335,
   "sha256": "89c2e154c42f12e10f602cdc82920ccda8435f588f91c02a87b9bd0f1f31e369",
-  "notes": "",
-  "publishedAt": "2026-12-17T14:48:53Z",
+  "notes": "Closes the sidebar when opening a tab, adds slider confirmation for tab deletion, renames the checklist views, expands checklist camera space and top button offset, and moves shared UI controls to mreow-nya-i.",
+  "publishedAt": "2026-12-17T14:52:38Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
