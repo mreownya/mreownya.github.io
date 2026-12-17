@@ -2,8 +2,8 @@
   "version": "0.2.7",
   "size": 52893391,
   "sha256": "8afe177d82172573bea5757e38b2b7e6b55342d0b2a6f25d51c6b29de4ef1208",
-  "notes": "",
-  "publishedAt": "2026-12-17T20:55:48Z",
+  "notes": "Adds Geo Hex update options and behavior, tightens Checklist indentation, and applies exact map plus screen camera pan limits to all views.",
+  "publishedAt": "2026-12-17T20:56:58Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
