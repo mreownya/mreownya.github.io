@@ -2,8 +2,8 @@
   "version": "0.2.10",
   "size": 52893651,
   "sha256": "675668c69e6c3ac4c4fb645bb05c3aa8da524b37b7e9c95bb2b7df672b3fb795",
-  "notes": "",
-  "publishedAt": "2026-12-18T09:17:26Z",
+  "notes": "Removes reset buttons from update options, uses mreow-nya-i checkboxes throughout, shows boundary boxes in every view, and aligns the Checklist root top branch with the children branch.",
+  "publishedAt": "2026-12-18T09:18:26Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
