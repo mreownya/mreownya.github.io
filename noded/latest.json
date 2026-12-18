@@ -1,9 +1,9 @@
 {
-  "version": "0.2.9",
-  "size": 52907179,
-  "sha256": "7aa3c877f61ee7024d9ba45ff51b4db751a134b6e12ae9e0aba94e33d72d23b6",
-  "notes": "Removes Checklist root centering and special child offsets so every node uses the same positioning and bottom branch layout, while keeping the root top-middle branch.",
-  "publishedAt": "2026-12-18T08:43:44Z",
+  "version": "0.2.10",
+  "size": 52893651,
+  "sha256": "675668c69e6c3ac4c4fb645bb05c3aa8da524b37b7e9c95bb2b7df672b3fb795",
+  "notes": "",
+  "publishedAt": "2026-12-18T09:17:26Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
