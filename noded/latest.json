@@ -2,8 +2,8 @@
   "version": "0.2.11",
   "size": 52907327,
   "sha256": "2eefde0530a05f07d350509f2f684b8db1aee66706b7f62c4e5f15ac8d648553",
-  "notes": "",
-  "publishedAt": "2026-12-18T09:34:02Z",
+  "notes": "Keeps the Checklist root top branch at its children branch position when the root is collapsed.",
+  "publishedAt": "2026-12-18T09:52:54Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
