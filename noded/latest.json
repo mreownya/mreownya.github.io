@@ -2,8 +2,8 @@
   "version": "0.2.15",
   "size": 52928143,
   "sha256": "500481c293dd58a6ba5f1f1a09c9e68440f67f2542da27d773d63979354fd49d",
-  "notes": "",
-  "publishedAt": "2026-12-21T11:50:15Z",
+  "notes": "Preview video now deletes and recreates nodes one by one in parent/children order, typing each node text over a decreasing interval and adding tags right after.",
+  "publishedAt": "2026-12-21T11:53:56Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
