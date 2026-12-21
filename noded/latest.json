@@ -2,8 +2,8 @@
   "version": "0.2.12",
   "size": 52927911,
   "sha256": "9d1c5e7c579b014d4fca65a59b2535758ad5396b040bf6c61e85772bc645f4f4",
-  "notes": "",
-  "publishedAt": "2026-12-21T10:43:21Z",
+  "notes": "Adds Actions > Video > Record preview video, which backs up and collapses the project, records the reveal animation with the camera fitted to all nodes, then saves the video and restores the project.",
+  "publishedAt": "2026-12-21T10:44:13Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
