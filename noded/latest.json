@@ -1,9 +1,9 @@
 {
-  "version": "0.2.14",
-  "size": 52913727,
-  "sha256": "26681fa79ab85670fd61809eaf7e71c6fd1527c94761826019c92b6627bd9798",
-  "notes": "Preview video camera pans and zooms much more slowly, and anticipates upcoming node sizes before they are revealed.",
-  "publishedAt": "2026-12-21T11:28:49Z",
+  "version": "0.2.15",
+  "size": 52928143,
+  "sha256": "500481c293dd58a6ba5f1f1a09c9e68440f67f2542da27d773d63979354fd49d",
+  "notes": "",
+  "publishedAt": "2026-12-21T11:50:15Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
