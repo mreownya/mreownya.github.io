@@ -1,9 +1,9 @@
 {
-  "version": "0.2.13",
-  "size": 52927583,
-  "sha256": "718882184a6b2b8c478780b3e019b0e193cc9f627a1345bd8160ae7fd7509551",
-  "notes": "Adds Actions > Video > Record preview video with project backup/restore, full reveal animation across all views, Android MediaProjection recording, and save location shown on the button.",
-  "publishedAt": "2026-12-21T11:08:30Z",
+  "version": "0.2.14",
+  "size": 52913727,
+  "sha256": "26681fa79ab85670fd61809eaf7e71c6fd1527c94761826019c92b6627bd9798",
+  "notes": "",
+  "publishedAt": "2026-12-21T11:26:50Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
