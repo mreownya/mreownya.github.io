@@ -2,8 +2,8 @@
   "version": "0.2.16",
   "size": 52927995,
   "sha256": "ed6399619c32fa48f6a78ba348621983b48709ce6df865a087b1f220ce4e2c2e",
-  "notes": "",
-  "publishedAt": "2026-12-21T12:04:42Z",
+  "notes": "Makes far-zoom node text LOD trigger much later via a configurable slider and disables it completely during preview video recording.",
+  "publishedAt": "2026-12-21T12:05:44Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
