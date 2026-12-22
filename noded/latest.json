@@ -2,8 +2,8 @@
   "version": "0.2.18",
   "size": 52938555,
   "sha256": "3ce3f6c18d3e5d4fb0d440218250ca0a318b821be315bd9456b07f582f6f92ce",
-  "notes": "",
-  "publishedAt": "2026-12-22T17:59:58Z",
+  "notes": "Fixes account sign-in on the web, adds profile badges, fixes loading projects from your device, adds a save location picker, and adds tester-only server projects with offline sync.",
+  "publishedAt": "2026-12-22T18:00:42Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
