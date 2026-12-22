@@ -1,9 +1,9 @@
 {
-  "version": "0.2.17",
-  "size": 52928015,
-  "sha256": "9f5868e8c0b3b30fb23d3657a650383b1af3c37e1f8f4684bc3b3ec3b0a59d0e",
-  "notes": "Adds preview pop sounds when nodes appear and while text types, and speeds up the preview typing ramp.",
-  "publishedAt": "2026-12-21T12:22:40Z",
+  "version": "0.2.18",
+  "size": 52938555,
+  "sha256": "3ce3f6c18d3e5d4fb0d440218250ca0a318b821be315bd9456b07f582f6f92ce",
+  "notes": "",
+  "publishedAt": "2026-12-22T17:59:58Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
