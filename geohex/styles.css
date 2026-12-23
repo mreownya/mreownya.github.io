@@ -497,3 +497,19 @@ footer .small {
 .community .button {
 	margin-top: 8px;
 }
+
+.community .socials-card {
+	--socials-ink: var(--ink);
+	--socials-muted: var(--muted);
+	--socials-accent: var(--green-ink);
+	--socials-font: 'Nunito', ui-rounded, system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--socials-display: 'Fredoka', 'Nunito', sans-serif;
+	--socials-bg: linear-gradient(180deg, #fff8de 0%, #ffe6a8 100%);
+	--socials-border: rgba(42, 22, 8, 0.16);
+	--socials-shadow: 2px 2px 0 rgba(42, 22, 8, 0.1);
+	--socials-link-bg: #fff3cf;
+	--socials-link-border: rgba(42, 22, 8, 0.16);
+	--socials-link-hover-bg: #ffcf4a;
+	--socials-link-hover-border: rgba(42, 22, 8, 0.4);
+	margin-top: 18px;
+}

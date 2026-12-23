@@ -154,6 +154,15 @@ h1 {
 	text-decoration: underline;
 }
 
+.home-socials {
+	width: min(380px, 100%);
+	margin: 28px auto 0;
+}
+
+.home-socials .socials-card {
+	width: 100%;
+}
+
 footer {
 	position: fixed;
 	bottom: 18px;

@@ -24,7 +24,8 @@
 			href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
 			rel="stylesheet"
 		/>
-		<link rel="stylesheet" href="styles.css?v=2" />
+		<link rel="stylesheet" href="/socials/socials.css" />
+		<link rel="stylesheet" href="styles.css?v=3" />
 	</head>
 	<body>
 		<header class="site-header">
@@ -38,7 +39,7 @@
 			<nav class="site-nav">
 				<a href="#features">Features</a>
 				<a href="#screens">Screens</a>
-				<a href="https://discord.gg/xjsTbxMBmb" target="_blank" rel="noreferrer">Discord</a>
+				<a href="#community">Socials</a>
 				<a href="#download" class="nav-download">Beta</a>
 			</nav>
 		</header>
@@ -234,20 +235,42 @@
 				<p class="small">Android 8.0 and newer. The GitHub releases page has the current notes and version history.</p>
 			</section>
 
-			<section class="section community">
+			<section id="community" class="section community">
 				<p class="kicker">Community</p>
-				<h2>Come hang out in the Everbloom Discord.</h2>
+				<h2>Come hang out with Everbloom.</h2>
 				<p>
-					Feedback, bug reports, screenshots, and the occasional walk. If you are testing the
-					beta, this is the place to report what broke.
+					Feedback, bug reports, screenshots, and the occasional walk. Pick Fluxer or Discord
+					and come say hello. If you are testing the beta, this is a good place to report what
+					broke.
 				</p>
-				<a
-					class="button secondary"
-					href="https://discord.gg/xjsTbxMBmb"
-					target="_blank"
-					rel="noreferrer"
-					>Join the Everbloom Discord</a
-				>
+				<section class="socials-card" aria-labelledby="socials-title">
+					<div class="socials-card-head">
+						<h3 class="socials-card-title" id="socials-title">Socials</h3>
+						<p class="socials-card-copy">Choose your chat app and come say hello.</p>
+					</div>
+					<div class="socials-card-list">
+						<a
+							class="socials-link"
+							href="https://fluxer.gg/M6q0CMrc"
+							target="_blank"
+							rel="noreferrer"
+						>
+							<img class="socials-icon" src="/socials/fluxer.png" alt="" width="32" height="32" />
+							<span class="socials-link-name">Fluxer</span>
+							<span class="socials-link-arrow" aria-hidden="true">↗</span>
+						</a>
+						<a
+							class="socials-link"
+							href="https://discord.gg/xjsTbxMBmb"
+							target="_blank"
+							rel="noreferrer"
+						>
+							<img class="socials-icon" src="/socials/discord.svg" alt="" width="32" height="32" />
+							<span class="socials-link-name">Discord</span>
+							<span class="socials-link-arrow" aria-hidden="true">↗</span>
+						</a>
+					</div>
+				</section>
 			</section>
 
 			<section class="section about">
@@ -272,7 +295,7 @@
 				<a href="#features">Features</a>
 				<a href="#screens">Screens</a>
 				<a href="#download">Beta</a>
-				<a href="https://discord.gg/xjsTbxMBmb" target="_blank" rel="noreferrer">Discord</a>
+				<a href="#community">Socials</a>
 			</nav>
 			<p class="small">Not a navigation or safety tool. Map data can be wrong.</p>
 		</footer>

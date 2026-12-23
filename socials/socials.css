@@ -1,0 +1,95 @@
+.socials-card {
+	box-sizing: border-box;
+	width: min(420px, 100%);
+	padding: 16px;
+	border: 1px solid var(--socials-border, rgba(255, 207, 239, 0.2));
+	border-radius: 16px;
+	background: var(--socials-bg, rgba(58, 21, 51, 0.86));
+	box-shadow: var(--socials-shadow, 0 18px 50px rgba(0, 0, 0, 0.28));
+	color: var(--socials-ink, #fff6fb);
+	font-family: var(
+		--socials-font,
+		'Nunito',
+		ui-rounded,
+		system-ui,
+		-apple-system,
+		'Segoe UI',
+		sans-serif
+	);
+	text-align: left;
+}
+
+.socials-card-head {
+	margin: 0 0 12px;
+}
+
+.socials-card-title {
+	margin: 0;
+	font-family: var(--socials-display, 'Fredoka', 'Nunito', sans-serif);
+	font-size: 0.74rem;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--socials-accent, #ff78c6);
+}
+
+.socials-card-copy {
+	margin: 4px 0 0;
+	font-size: 0.92rem;
+	line-height: 1.45;
+	color: var(--socials-muted, #e4b5d8);
+}
+
+.socials-card-list {
+	display: grid;
+	gap: 8px;
+}
+
+.socials-link {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 12px;
+	border: 1px solid var(--socials-link-border, rgba(255, 207, 239, 0.18));
+	border-radius: 12px;
+	background: var(--socials-link-bg, rgba(255, 255, 255, 0.04));
+	color: inherit;
+	text-decoration: none;
+	transition:
+		border-color 120ms ease,
+		background 120ms ease;
+}
+
+.socials-link:hover {
+	border-color: var(--socials-link-hover-border, rgba(255, 120, 198, 0.7));
+	background: var(--socials-link-hover-bg, rgba(82, 34, 74, 0.95));
+}
+
+.socials-icon {
+	flex: none;
+	width: 32px;
+	height: 32px;
+	border-radius: 9px;
+	object-fit: cover;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+}
+
+.socials-link-name {
+	flex: 1;
+	font-family: var(--socials-display, 'Fredoka', 'Nunito', sans-serif);
+	font-size: 1rem;
+	font-weight: 600;
+}
+
+.socials-link-arrow {
+	font-size: 0.95rem;
+	color: var(--socials-muted, #e4b5d8);
+	transition:
+		transform 120ms ease,
+		color 120ms ease;
+}
+
+.socials-link:hover .socials-link-arrow {
+	transform: translate(2px, -2px);
+	color: var(--socials-ink, #fff6fb);
+}

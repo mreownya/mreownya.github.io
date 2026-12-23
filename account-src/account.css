@@ -133,16 +133,24 @@ h1 {
 }
 
 footer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 14px;
 	padding: 18px;
 	text-align: center;
 	color: #e4b5d8;
 	font-size: 0.8rem;
 }
 
-footer a {
-	color: #ff78c6;
-	font-weight: 700;
-	text-decoration: none;
+footer p {
+	margin: 0;
+}
+
+footer .socials-card {
+	--socials-font: var(--nya-font-body);
+	--socials-display: var(--nya-font-display);
+	width: min(420px, 100%);
 }
 
 @media (max-width: 560px) {
