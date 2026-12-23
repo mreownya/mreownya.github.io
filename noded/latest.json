@@ -2,8 +2,8 @@
   "version": "0.2.20",
   "size": 52937759,
   "sha256": "868ea1ceb43891fab4ec7a0d68a5051ba966a8f0beb0bc2f210ca803a3911824",
-  "notes": "",
-  "publishedAt": "2026-12-23T10:45:26Z",
+  "notes": "Makes the Noded copyright notice explicit in the web page, welcome screen, and app metadata.",
+  "publishedAt": "2026-12-23T10:46:18Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
