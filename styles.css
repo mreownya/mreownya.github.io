@@ -16,7 +16,7 @@ body {
 	margin: 0;
 	display: grid;
 	place-items: center;
-	padding: 28px;
+	padding: 28px 28px 64px;
 	background-color: var(--bg);
 	background-image:
 		radial-gradient(1100px 680px at 12% -8%, rgba(255, 120, 198, 0.46), transparent 62%),
