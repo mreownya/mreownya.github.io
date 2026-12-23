@@ -2,8 +2,8 @@
   "version": "0.2.21",
   "size": 52886631,
   "sha256": "0f2ea5728589212dc76c6747d8fc244529d74f214bdd8611a9746939d1dbf40b",
-  "notes": "",
-  "publishedAt": "2026-12-23T11:07:08Z",
+  "notes": "Reworks the Noded website into the Geo Hex layout with Noded styling and removes Multiplayer mentions.",
+  "publishedAt": "2026-12-23T11:07:56Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
