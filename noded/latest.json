@@ -1,9 +1,9 @@
 {
-  "version": "0.2.23",
-  "size": 52868519,
-  "sha256": "7442e2f5c45e12bdcc332749e327b7844e0829e9d785a8cbe98e4e002ad209b6",
-  "notes": "Adds tag selection and copy/cut/paste, auto-edits tags created with Shift+T, and uses shared smart server IP failover for server access.",
-  "publishedAt": "2026-12-26T09:28:24Z",
+  "version": "0.2.24",
+  "size": 52890095,
+  "sha256": "d345de64de3693e0172d6a0bb5ad8c7e95969093aad46d852bf062c1b4a0408d",
+  "notes": "",
+  "publishedAt": "2026-12-26T10:02:01Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
