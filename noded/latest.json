@@ -2,8 +2,8 @@
   "version": "0.2.24",
   "size": 52890095,
   "sha256": "d345de64de3693e0172d6a0bb5ad8c7e95969093aad46d852bf062c1b4a0408d",
-  "notes": "",
-  "publishedAt": "2026-12-26T10:02:01Z",
+  "notes": "Fixes multi-device reconnect loops, camera drift, Drive autosave leaks, stuck loading on phone, adds stable server project IDs and renaming, and merges project storage into the Multiplayer window.",
+  "publishedAt": "2026-12-26T10:02:46Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
