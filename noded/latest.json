@@ -1,9 +1,9 @@
 {
-  "version": "0.2.22",
-  "size": 52872943,
-  "sha256": "952ebeeb543ce442575b37fed1330d9d9b5d6f86811e8749e0d7ca336e51b6b0",
-  "notes": "Fixes Enter while editing tags, keeps the node context menu inside the screen, and adds Shift+T to create a tag on selected nodes.",
-  "publishedAt": "2026-12-26T08:45:24Z",
+  "version": "0.2.23",
+  "size": 52868519,
+  "sha256": "7442e2f5c45e12bdcc332749e327b7844e0829e9d785a8cbe98e4e002ad209b6",
+  "notes": "",
+  "publishedAt": "2026-12-26T09:27:43Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
