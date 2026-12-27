@@ -2,8 +2,8 @@
   "version": "0.2.25",
   "size": 53128439,
   "sha256": "9c8c8816ed183b4006206682a782ab658b0ca2fa66399b0d95aea86c20f2f32c",
-  "notes": "",
-  "publishedAt": "2026-12-27T10:10:52Z",
+  "notes": "Uses the generalized SlideConfirm component from mreow-nya-i for tab deletion and multiplayer confirmations.",
+  "publishedAt": "2026-12-27T10:11:48Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
