@@ -2,8 +2,8 @@
   "version": "0.2.26",
   "size": 53144655,
   "sha256": "167a829e38c0fad871984c873311907240c95abe697ef045862e108e02678488",
-  "notes": "",
-  "publishedAt": "2026-12-28T17:56:21Z",
+  "notes": "Moves Multiplayer to Options, clarifies masters with crowns and master transfer controls, adds default project names and project renaming in Options, and improves server project rename/multiplayer flows.",
+  "publishedAt": "2026-12-28T17:57:04Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
