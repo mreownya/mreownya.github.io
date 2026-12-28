@@ -1,9 +1,9 @@
 {
-  "version": "0.2.27",
-  "size": 53145599,
-  "sha256": "27c62e56b9bea79d2a8cc441bb3d26699c444441fcea8aa86c4497c4b2ce2c23",
-  "notes": "Moves Multiplayer to the top of Options, adds cancellable join requests, owner folders with ownership info for server projects, and reactive project lists.",
-  "publishedAt": "2026-12-28T18:36:40Z",
+  "version": "0.2.28",
+  "size": 53145503,
+  "sha256": "e7f507eae78cd7584efa6f68b8a0502fe606d9cf062f34ed0c59ee1e76e2a553",
+  "notes": "",
+  "publishedAt": "2026-12-28T18:41:21Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
