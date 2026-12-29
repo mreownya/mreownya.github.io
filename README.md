@@ -5,6 +5,7 @@ The Everbloom home, Geo Hex site, and Noded site/app.
 - `/` is the short Everbloom intro.
 - `/geohex/` is the Geo Hex page.
 - `/noded/` is the Noded page and `/noded/app` is the Noded web app.
+- `/terraffiti/` is the Terraffiti web test app, copied from the Terraffiti repo by its `scripts/publish-web.sh`.
 
 The Android betas are in the releases tab.
 
