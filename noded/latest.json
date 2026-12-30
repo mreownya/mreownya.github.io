@@ -2,8 +2,8 @@
   "version": "0.2.29",
   "size": 53706739,
   "sha256": "912ecf8312f4a341317d777ee2effcc2e25f9ca1635b5aa7ab69264a1bca637c",
-  "notes": "",
-  "publishedAt": "2026-12-30T11:44:20Z",
+  "notes": "Adds local project history with configurable max (default 100), automatic snapshots when switching projects, unique project entries, Android Documents/Noded/projects storage, and slide-to-remove management.",
+  "publishedAt": "2026-12-30T11:45:02Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
