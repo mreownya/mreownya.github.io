@@ -1,9 +1,9 @@
 {
-  "version": "0.2.28",
-  "size": 53145503,
-  "sha256": "e7f507eae78cd7584efa6f68b8a0502fe606d9cf062f34ed0c59ee1e76e2a553",
-  "notes": "Makes Actions categories collapsible and moves Account to the top.",
-  "publishedAt": "2026-12-28T18:42:03Z",
+  "version": "0.2.29",
+  "size": 53706739,
+  "sha256": "912ecf8312f4a341317d777ee2effcc2e25f9ca1635b5aa7ab69264a1bca637c",
+  "notes": "",
+  "publishedAt": "2026-12-30T11:44:20Z",
   "apk": "noded-latest.apk",
   "url": "https://github.com/mreownya/mreownya.github.io/releases/download/noded-latest/Noded-latest-universal.apk"
 }
